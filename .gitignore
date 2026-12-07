@@ -27,6 +27,10 @@ yarn-error.log*
 package-lock.json
 yarn.lock
 
+# Local secrets (FAL_KEY for scripts/fal-generate-image.py)
+.env
+.env.*
+
 # Python (if adding scripts)
 __pycache__/
 *.py[cod]
